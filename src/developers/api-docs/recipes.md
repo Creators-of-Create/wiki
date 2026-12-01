@@ -2,6 +2,7 @@
 title: Custom Recipes
 description: How to write recipes for Create using datapacks and KubeJS.
 
+prev: false
 next: false
 ---
 
