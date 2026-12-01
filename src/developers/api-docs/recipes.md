@@ -13,7 +13,7 @@ Create, like Vanilla and plenty of other mods, uses the Datapack JSON format int
 This lets you further customize Create for whatever modpack you're playing with it on.
 This article will describe how to [set up your datapack](#getting-started),
 [add recipes with JSON](#adding-a-recipe),
-and [add recipes with other mods](#adding-recipes-with-other-mods).
+and [add recipes with other mods](#managing-recipes-with-other-mods).
 
 ## What even *is* a Datapack?
 Datapacks are a Vanilla-provided method to modify, add, and remove certain content from the game.
